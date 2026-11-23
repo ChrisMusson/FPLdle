@@ -4,6 +4,8 @@
  */
 
 :root {
+    /* Stops forced-dark browsers (Chrome Android, Samsung Internet) re-colouring the page */
+    color-scheme: dark;
     --background: hsl(224 71.4% 4.1%);
     --foreground: hsl(210 20% 98%);
     --card: hsl(219 40% 8%);
@@ -35,6 +37,10 @@
 
     /* Tailwind's rounded-xs, which every planner control uses */
     --radius-xs: 2px;
+}
+
+html {
+    background: var(--background);
 }
 
 * {
